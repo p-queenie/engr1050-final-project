@@ -16,7 +16,7 @@
 
 <p>The motor needs 5V, which is more voltage than a Pico pin can supply on its GPIO pins (3.3V). Hence, a transistor allows the PICO's 3.3V output to turn on the 5V fan without overloading the PICO.</p>
 
-<img src="media/transistor-step3-led.jpg" alt="The transistor test circuit, with the LED between the emitter and the negative rail." width="400">
+<img src="media/transistor.jpg" alt="The transistor test circuit, with the LED between the emitter and the negative rail." width="400">
 
 <h2>PIR motion sensor</h2>
 
@@ -28,10 +28,14 @@
   
 <p>The resistor restricts electrical current flow so the LED and the transistor don't pull too much current and burn themselves out or fry the Pico's GPIO pins.</p>
 
+<img src="media/resistor.jpg" width="400">
+  
 <h2>Diode</h2>
 
 <p>The diode acts as a one-way pressure valve that protects the transistor and PICO from inductive voltage spikes, which comes from the fan's motor coils when it abruptly turns off.</p>
 
+<img src="media/diode.jpg" width="400">
+  
 <h2>5V brushless fan</h2>
 Turned on when enough voltage (5V) was supplied.
 
