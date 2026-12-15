@@ -12,18 +12,27 @@
 
 <h1>Components</h1>
 
-<h2>Potentiometer angle sensor</h2>
+<h2>Transistor</h2>
 
-<p>A potentiometer at the pivot measures the arm's angle. The Pico reads it on pin GP26 as a number from 0 to 65535. We recorded the reading with the arm at 0 and at 90 degrees, and convert between the two. To test it, we held the arm at -60, 0, and 60 degrees and checked the angle printed in Thonny.</p>
-
-<img src="media/pot-mount.jpg" alt="The stand clamped under a lab bench with the arm hanging free." width="300">
-<img src="media/pot-wire-signal.jpg" alt="A jumper from the potentiometer's center pin to GP26." width="300">
-
-<h2>Transistor switch</h2>
-
-<p>The motor needs more current than a Pico pin can supply, so a transistor switches it on and off for the Pico. We tested the transistor on an LED first: the LED blinks once a second, driven only through the transistor.</p>
+<p>The motor needs 5V, which is more voltage than a Pico pin can supply on its GPIO pins (3.3V). Hence, a transistor allows the PICO's 3.3V output to turn on the 5V fan without overloading the PICO.</p>
 
 <img src="media/transistor-step3-led.jpg" alt="The transistor test circuit, with the LED between the emitter and the negative rail." width="400">
 
+<h2>PIR motion sensor</h2>
+
+<p>The PIR motion sensor detects motion by measuring changes in infrared radiation emitted by humans. We first tested it by attaching a LED component to the circuit, which turned on whenver motion was detected.</p>
+
+<h2>Resistor</h2>
+  
+<p>The resistor restricts electrical current flow so the LED and the transistor don't pull too much current and burn themselves out or fry the Pico's GPIO pins.</p>
+
+<h2>Diode</h2>
+
+<p>The diode acts as a one-way pressure valve that protects the transistor and PICO from inductive voltage spikes, which comes from the fan's motor coils when it abruptly turns off.</p>
+
+  
+<h2>5V brushless fan</h2>
+Turned on when enough voltage was supplied.
+  
 </body>
 </html>
